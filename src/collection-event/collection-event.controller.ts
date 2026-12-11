@@ -1,10 +1,10 @@
 import { Controller, Post, Req, Request } from '@nestjs/common';
-import { ApiUseTags } from '@nestjs/swagger';
+import { ApiTags } from '@nestjs/swagger';
 import { reportGenerator } from '../parser/har/report-generator';
 
 
 // @UseGuards(AuthGuard('jwt'))
-@ApiUseTags('collection-event')
+@ApiTags('collection-event')
 @Controller('collection-event')
 export class CollectionEventController {
 
