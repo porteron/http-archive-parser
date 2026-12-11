@@ -26,12 +26,14 @@
     "migration:revert": "ts-node node_modules/.bin/typeorm migration:revert"
   },
   "dependencies": {
-    "@nestjs/common": "^6.0.0",
+    "@fastify/static": "^6.0.0",
+    "@fastify/view": "^7.0.0",
+    "@nestjs/common": "^9.0.5",
     "@nestjs/core": "^9.0.5",
-    "@nestjs/platform-express": "^6.0.0",
-    "@nestjs/platform-fastify": "^6.7.1",
-    "@nestjs/swagger": "^3.1.0",
-    "@nestjs/typeorm": "^6.1.3",
+    "@nestjs/platform-express": "^9.0.5",
+    "@nestjs/platform-fastify": "^9.0.5",
+    "@nestjs/swagger": "^6.0.0",
+    "@nestjs/typeorm": "^9.0.0",
     "aws-sdk": "^2.1099.0",
     "cors": "^2.8.5",
     "fastify-swagger": "^2.4.0",
@@ -40,15 +42,16 @@
     "lodash": "^4.17.21",
     "minimist": "^1.2.6",
     "node-fetch": "^2.6.7",
-    "pg": "^7.12.1",
+    "pg": "^8.5.1",
     "rimraf": "^2.6.2",
-    "rxjs": "^6.3.3",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.2.0",
     "tsconfig-paths": "^3.10.1",
-    "typeorm": "^0.2.45",
+    "typeorm": "^0.3.0",
     "ua-parser-js": "^0.7.31"
   },
   "devDependencies": {
-    "@nestjs/testing": "^6.0.0",
+    "@nestjs/testing": "^9.0.5",
     "@types/express": "4.16.1",
     "@types/jest": "24.0.11",
     "@types/node": "11.13.4",
@@ -57,10 +60,10 @@
     "prettier": "1.17.0",
     "supertest": "4.0.2",
     "ts-jest": "24.0.2",
-    "ts-node": "8.1.0",
+    "ts-node": "^10.9.1",
     "tsc-watch": "2.2.1",
     "tslint": "5.16.0",
-    "typescript": "3.4.3"
+    "typescript": "^4.9.5"
   },
   "jest": {
     "moduleFileExtensions": [
